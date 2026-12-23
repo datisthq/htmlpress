@@ -3,10 +3,10 @@ name: htmlpress-authoring
 description: Use when writing or editing pages in an htmlpress project — the page contract (title, order, head, metas), headings and the TOC, semantic HTML, the htmlpress-* components, code blocks, math, includes and checking the build.
 ---
 
-# Htmlpress Authoring
+# HtmlPress Authoring
 
 An htmlpress project is a set of `.html` pages: by default every one in its folder, or the ones
-`include` picks from anywhere in a repository. Htmlpress wraps each in one layout with a
+`include` picks from anywhere in a repository. HtmlPress wraps each in one layout with a
 navigation and a theme, so a page carries content only: no `<nav>`, no site header, no styling.
 
 ## When to use this skill

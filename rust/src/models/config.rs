@@ -19,7 +19,7 @@ pub struct Config {
     pub favicon: Option<String>,
     /// An image's URL shown before the site title in the brand.
     pub logo: Option<String>,
-    /// The site title in the header and after each page title; defaults to "Htmlpress".
+    /// The site title in the header and after each page title; defaults to "HtmlPress".
     pub title: Option<Localized>,
     /// The site description, used for pages without one of their own; defaults to
     /// "Static site generator".
@@ -65,7 +65,7 @@ pub struct Config {
     pub plugins: Plugins,
 }
 
-/// Textlane plugins a project adds to the page pipeline, as Livemark's `plugins` does:
+/// TextLane plugins a project adds to the page pipeline, as Livemark's `plugins` does:
 /// `md` on a Markdown page's tree before heading ids and components, `html` on every
 /// page's tree before heading slugs.
 #[derive(Debug, Clone, Default, PartialEq, Deserialize, Serialize)]

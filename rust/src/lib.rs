@@ -1,4 +1,4 @@
-//! Htmlpress turns HTML pages, or Markdown, from anywhere in a project into one site: every
+//! HtmlPress turns HTML pages, or Markdown, from anywhere in a project into one site: every
 //! page gets one layout, one theme and a navigation, with a live-reloading dev server. The binary is `htmlpress`;
 //! this library is what it runs.
 

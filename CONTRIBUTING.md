@@ -3,7 +3,7 @@
 > [!WARNING]
 > **We don't accept pull requests from outside contributors.** Pull requests opened by anyone outside the team are closed without review. If you've found a bug or have an idea, open an issue or start a discussion instead, as described below.
 
-Htmlpress is an open-source project developed by the [Datist](https://datist.io) team. Everyone is welcome to help shape it with bug reports, ideas and questions; code changes come from team members.
+HtmlPress is an open-source project developed by the [Datist](https://datist.io) team. Everyone is welcome to help shape it with bug reports, ideas and questions; code changes come from team members.
 
 ## Contributors
 
@@ -11,7 +11,7 @@ Htmlpress is an open-source project developed by the [Datist](https://datist.io)
 
 Open an issue on [GitHub Issues](https://github.com/datisthq/htmlpress/issues). A good report includes:
 
-- the Htmlpress version and how you use it
+- the HtmlPress version and how you use it
 - the smallest input that reproduces the problem
 - the output you got and the output you expected
 
@@ -20,14 +20,14 @@ Open an issue on [GitHub Issues](https://github.com/datisthq/htmlpress/issues). 
 Use [GitHub Discussions](https://github.com/datisthq/htmlpress/discussions) for anything that isn't a bug:
 
 - [Ideas](https://github.com/datisthq/htmlpress/discussions/new?category=ideas): features and improvements you'd like to see
-- [Q&A](https://github.com/datisthq/htmlpress/discussions/new?category=q-a): questions about using Htmlpress
-- [Show and tell](https://github.com/datisthq/htmlpress/discussions/new?category=show-and-tell): projects built with Htmlpress
+- [Q&A](https://github.com/datisthq/htmlpress/discussions/new?category=q-a): questions about using HtmlPress
+- [Show and tell](https://github.com/datisthq/htmlpress/discussions/new?category=show-and-tell): projects built with HtmlPress
 
 Ideas the team picks up turn into issues.
 
 ## Members
 
-The rest of this guide is for Datist team members working on Htmlpress.
+The rest of this guide is for Datist team members working on HtmlPress.
 
 ### Quick start
 
@@ -107,7 +107,7 @@ A change is ready to push when `pnpm test` is green.
 
 1. **Open an issue first** for anything bigger than a typo or a small bug. It's easier to align on direction before code.
 2. **Branch from `main`** with a short descriptive name (e.g. `fix-fragment-title`, `feat-search`).
-3. **Write a focused commit history**. Htmlpress uses [Conventional Commits](https://www.conventionalcommits.org/) — the prefix drives release-please:
+3. **Write a focused commit history**. HtmlPress uses [Conventional Commits](https://www.conventionalcommits.org/) — the prefix drives release-please:
    - `fix:` — bug fix → patch release
    - `feat:` — new feature → minor release
    - `chore:`, `docs:`, `refactor:`, `test:`, `perf:` — no release

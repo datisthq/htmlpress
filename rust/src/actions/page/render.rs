@@ -975,7 +975,7 @@ fn create_footer(language: &SiteLanguage) -> String {
         .replace("{heart}", "<span aria-label=\"love\">❤</span>")
         .replace(
             "{htmlpress}",
-            "<a href=\"https://htmlpress.dev\">Htmlpress</a>",
+            "<a href=\"https://htmlpress.dev\">HtmlPress</a>",
         );
     format!("<p>{text}</p>")
 }

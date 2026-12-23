@@ -428,7 +428,7 @@ fn fills_the_logo_banner_and_footer() -> crate::Result<()> {
     assert!(html.contains(
         r#"<link rel="icon" href="/_htmlpress/logo.svg" type="image/svg+xml">"#
     ));
-    assert!(html.contains(r#"<a href="https://htmlpress.dev">Htmlpress</a>"#));
+    assert!(html.contains(r#"<a href="https://htmlpress.dev">HtmlPress</a>"#));
     site.config.logo = Some("/logo.svg".to_owned());
     site.config.banner = Some("<a href=\"/new\">New</a>".into());
     let html = render_page(&site, &site.pages[0], false)?.0;

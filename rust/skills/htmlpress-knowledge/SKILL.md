@@ -3,11 +3,11 @@ name: htmlpress-knowledge
 description: Use when writing internal docs for people with htmlpress — a project's knowledge base of research, reports, registers and decisions in `.humans/`, kept beside the code and read as one site.
 ---
 
-# Htmlpress Knowledge
+# HtmlPress Knowledge
 
 A knowledge base is what the people on a project read to know why it is the way it is: research,
 reports, registers of things counted, and the decisions made. It is not the user docs, which
-teach a product, and not agent instructions (`AGENTS.md`, skills), which steer an agent. Htmlpress
+teach a product, and not agent instructions (`AGENTS.md`, skills), which steer an agent. HtmlPress
 builds it the way it builds any site: one HTML page per document, one theme, one navigation.
 
 ## When to use this skill

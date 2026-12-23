@@ -3,9 +3,9 @@ name: htmlpress-customization
 description: Use when changing an htmlpress site's look or chrome — overriding --htmlpress-* tokens, escaping the layout, styles or a component into .htmlpress/ with `htmlpress escape`, adding routes, layouts and project components.
 ---
 
-# Htmlpress Customization
+# HtmlPress Customization
 
-Htmlpress ships a layout, a theme and a library of components, all compiled into the binary.
+HtmlPress ships a layout, a theme and a library of components, all compiled into the binary.
 A file under `.htmlpress/` at a built-in's path replaces it; a new name adds one of your own.
 
 ## When to use this skill

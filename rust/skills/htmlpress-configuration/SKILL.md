@@ -3,7 +3,7 @@ name: htmlpress-configuration
 description: Use when editing htmlpress.yaml — site metadata, base, include/exclude globs, code themes, sections (blog, changelog, custom), links, languages, versions, patches, head tags, agent skills, content signals, the edit link and textlane plugins.
 ---
 
-# Htmlpress Configuration
+# HtmlPress Configuration
 
 `htmlpress.yaml` at the project root is optional; its keys follow Livemark's config. An unknown
 key is an error, so a typo fails the build instead of being ignored.
@@ -54,7 +54,7 @@ head:
 - `base` — a sub-path such as `/repo/`. Root-relative URLs get it as a prefix, so write them
   without it.
 - `title`, `description`, `logo`, `favicon` (URLs) and `banner` (HTML above the header).
-  `title` defaults to `Htmlpress` and `description` to `Static site generator`, and the
+  `title` defaults to `HtmlPress` and `description` to `Static site generator`, and the
   default description fills every page without its own: set both.
 - `breadcrumbs` — `false` hides the folder trail above every page; default `true`, and a
   page's `<meta name="breadcrumbs">` overrides it.

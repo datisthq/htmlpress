@@ -3,7 +3,7 @@ name: htmlpress-landing
 description: Use when designing or rewriting an htmlpress project's landing page at .htmlpress/routes/index.html — a bare route, hero, sections, screenshots and calls to action as project components, taking htmlpress.dev's own landing as the reference.
 ---
 
-# Htmlpress Landing
+# HtmlPress Landing
 
 Guidance for designing the page at `/` of an htmlpress project. The mechanics of a route and a
 project component are in `htmlpress-customization`; this skill is about what goes on the page.

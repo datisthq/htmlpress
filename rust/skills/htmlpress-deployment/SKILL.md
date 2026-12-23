@@ -3,7 +3,7 @@ name: htmlpress-deployment
 description: Use when publishing an htmlpress site — building into .htmlpress/build/, setting site and base, and wiring Cloudflare, GitHub Pages, Vercel, Netlify or any static host, by hand or from CI.
 ---
 
-# Htmlpress Deployment
+# HtmlPress Deployment
 
 `htmlpress build` writes a fully static site; every host that serves a directory of files can
 serve it. There is no client-side routing, so no host needs an SPA fallback.

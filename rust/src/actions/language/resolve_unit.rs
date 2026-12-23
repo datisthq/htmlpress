@@ -19,7 +19,7 @@ fn makes_one_english_language_without_languages() {
     );
     assert_eq!(
         (language.locale.as_str(), language.title.as_str()),
-        ("en", "Htmlpress")
+        ("en", "HtmlPress")
     );
     assert_eq!(
         language.config.description,

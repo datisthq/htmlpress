@@ -1,4 +1,4 @@
-# Htmlpress
+# HtmlPress
 
 The HTML-first static site generator for humans and agents. Write HTML pages, or
 Markdown, wherever they live in your project, and htmlpress turns them into one site. Each
